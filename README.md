@@ -62,3 +62,4 @@ Pick one bus rhythm and do not move it. Set the blend knob to about 30 percent a
 Waves and Eddie Kramer Pie are trademarks of their respective owners. This page is an independent practitioner write up and is not affiliated with or endorsed by Waves Audio Ltd. Product behavior may differ between versions.
 
 <!-- m:64cc861202 -->
+
